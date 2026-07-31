@@ -13,9 +13,9 @@ IF OBJECT_ID('bronze.categories', 'U') IS NOT NULL
     DROP TABLE bronze.categories;
 GO
 CREATE TABLE bronze.categories (
-    category_id      INT,
-    category_name    NVARCHAR(50),
-    description      NVARCHAR(50)
+    category_id       INT,
+    category_name     NVARCHAR(50),
+    description_      VARCHAR(100)
 );
 GO
 
